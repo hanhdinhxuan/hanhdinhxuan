@@ -7,6 +7,8 @@
 
 I'm a full-stack software engineer in Vietnam, working commercially since 2022. I build web products end to end, from database schemas and APIs to React interfaces, mostly with TypeScript, Node.js, NestJS and PostgreSQL.
 
+Portfolio and CV: [hanhdinhxuan.pages.dev](https://hanhdinhxuan.pages.dev)
+
 ## Featured projects
 
 ### [My Money](https://github.com/hanhdinhxuan/my-money)
