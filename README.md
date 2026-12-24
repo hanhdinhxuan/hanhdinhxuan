@@ -7,7 +7,7 @@
 
 I'm a full-stack software engineer in Vietnam with 3+ years of experience, mainly in backend work: APIs, databases, authentication, payments and background jobs. I use Node.js, TypeScript and React, and I build my own products from the first screen to the data layer.
 
-## My Money
+## [My Money](https://github.com/hanhdinhxuan/my-money)
 
 A personal finance app for Android that shows how much you can safely spend after bills and savings. It works fully offline, with no account and no tracking.
 
@@ -21,7 +21,7 @@ A personal finance app for Android that shows how much you can safely spend afte
 - Balances are calculated from the transactions, so they cannot drift from the ledger.
 - Tests include random operation sequences, deliberately broken financial rules and full browser flows.
 
-React, TypeScript, Capacitor, SQLite. The app is in Vietnamese, and the screenshots use sample data.
+React, TypeScript, Capacitor, SQLite. The app is in Vietnamese, and the screenshots use sample data. Open source under the MIT license.
 
 ## Online game, in development
 
