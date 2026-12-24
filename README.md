@@ -2,10 +2,10 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-mobile-dark.png">
   <source media="(max-width: 600px)" srcset="assets/banner-mobile-light.png">
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <img src="assets/banner-light.png" width="100%" alt="Hanh Dinh Xuan, full-stack software engineer, mainly backend. A map connects three projects: My Money, Recent Tab and an online game.">
+  <img src="assets/banner-light.png" width="100%" alt="Hanh Dinh Xuan, full-stack software engineer. A map connects three projects: My Money, Recent Tab and an online game.">
 </picture></p>
 
-I'm a full-stack software engineer in Vietnam with 4+ years of experience, mainly in backend work: APIs, databases, authentication, payments and background jobs. I use Node.js, TypeScript and React, and I build my own products from the first screen to the data layer.
+I'm a full-stack software engineer in Vietnam with 4+ years of experience across APIs, databases, authentication, payments and background jobs. I use Node.js, TypeScript and React, and I build my own products from the first screen to the data layer.
 
 ## [My Money](https://github.com/hanhdinhxuan/my-money)
 
